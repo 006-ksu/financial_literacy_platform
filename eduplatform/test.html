@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тест на финансовую грамотность </title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .test-page { padding: 60px 20px; max-width: 900px; margin: auto; }
+    .test-page h1 { text-align: center; color: #62e39e; margin-bottom: 20px; }
+    .intro { text-align: center; margin-bottom: 40px; color: #ccc; }
+
+    .question {
+      background: #1e1e1e;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+    }
+    .question h3 { margin-bottom: 15px; color: #fff; }
+    .options label { display: block; margin-bottom: 10px; cursor: pointer; color: #ccc; }
+    .options input { margin-right: 10px; accent-color: #62e39e; }
+    .options label:hover { color: #62e39e; }
+
+    .submit-btn {
+      display: block; margin: 30px auto;
+      background: #62e39e; color: #fff;
+      padding: 12px 30px; border-radius: 25px;
+      border: none; cursor: pointer;
+      font-weight: bold; transition: 0.3s;
+    }
+    .submit-btn:hover { background: #4fc488; transform: scale(1.05); }
+
+    .result-box {
+      margin-top: 30px; padding: 20px;
+      background: #1e1e1e; border-radius: 10px;
+      text-align: center; color: #fff;
+      opacity: 0; transform: translateY(20px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+    .result-box.show {
+      opacity: 1; transform: translateY(0);
+    }
+
+    .loader {
+      border: 5px solid #333;
+      border-top: 5px solid #62e39e;
+      border-radius: 50%;
+      width: 50px; height: 50px;
+      margin: 20px auto;
+      animation: spin 1s linear infinite;
+    }
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+  </style>
+</head>
+<body>
+
+<header class="main-header">
+  <div class="container nav-bar">
+    <div class="logo">Edu<span>Platform</span></div>
+    <nav>
+      <ul>
+        <li><a href="financial_literacy_platform.html">Главная</a></li>
+        <li><a href="test.html">Тест</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="test-page">
+  <h1>Тест по финансовой грамотности</h1>
+  <p class="intro">Ответьте на 30 вопросов и узнайте свой уровень финансовой грамотности.</p>
+
+  <form id="quizForm">
+
+<!-- 1 -->
+<div class="question">
+  <h3>1. Как безопаснее хранить долгосрочные накопления?</h3>
+  <div class="options">
+    <label><input type="radio" name="q1" value="0"> Наличными дома</label>
+    <label><input type="radio" name="q1" value="1"> Банковский вклад в государственном банке (АСБ/Беларусбанк)</label>
+    <label><input type="radio" name="q1" value="0"> На карте друга</label>
+  </div>
+</div>
+
+<!-- 2 -->
+<div class="question">
+  <h3>2. В какой валюте белорусы традиционно снижают валютные риски?</h3>
+  <div class="options">
+    <label><input type="radio" name="q2" value="1"> Доля в USD/EUR + часть в BYN</label>
+    <label><input type="radio" name="q2" value="0"> Только в BYN</label>
+    <label><input type="radio" name="q2" value="0"> Только в российском рубле</label>
+  </div>
+</div>
+
+<!-- 3 -->
+<div class="question">
+  <h3>3. Что произойдет при просрочке кредита ?</h3>
+  <div class="options">
+    <label><input type="radio" name="q3" value="1"> Ухудшится кредитная история в БКИ (Белорусское кредитное бюро)</label>
+    <label><input type="radio" name="q3" value="0"> Банк повысит лимит</label>
+    <label><input type="radio" name="q3" value="0"> Ничего</label>
+  </div>
+</div>
+
+<!-- 4 -->
+<div class="question">
+  <h3>4. Что из этого подлежит обязательному страхованию вкладов ?</h3>
+  <div class="options">
+    <label><input type="radio" name="q4" value="1"> Вклады физлиц в банках РБ</label>
+    <label><input type="radio" name="q4" value="0"> Инвестиции на БФБ</label>
+    <label><input type="radio" name="q4" value="0"> Криптовалюта</label>
+  </div>
+</div>
+
+<!-- 5 -->
+<div class="question">
+  <h3>5. Где безопаснее покупать валюту ?</h3>
+  <div class="options">
+    <label><input type="radio" name="q5" value="1"> В банках или мобильных приложениях банков</label>
+    <label><input type="radio" name="q5" value="0"> У частных менял</label>
+    <label><input type="radio" name="q5" value="0"> В соцсетях</label>
+  </div>
+</div>
+
+<!-- 6 -->
+<div class="question">
+  <h3>6. Какой способ оплаты  наиболее безопасен?</h3>
+  <div class="options">
+    <label><input type="radio" name="q6" value="1"> Оплата через ЕРИП или официальные сервисы банков</label>
+    <label><input type="radio" name="q6" value="0"> Перевод на неизвестную карту</label>
+    <label><input type="radio" name="q6" value="0"> Перевод по переписке в соцсетях</label>
+  </div>
+</div>
+
+<!-- 7 -->
+<div class="question">
+  <h3>7. Что произойдёт при досрочном снятии денег с депозита в BYN?</h3>
+  <div class="options">
+    <label><input type="radio" name="q7" value="1"> Вы потеряете проценты</label>
+    <label><input type="radio" name="q7" value="0"> Получите бонус</label>
+    <label><input type="radio" name="q7" value="0"> Проценты увеличатся</label>
+  </div>
+</div>
+
+<!-- 8 -->
+<div class="question">
+  <h3>8. Признак финансовой пирамиды ?</h3>
+  <div class="options">
+    <label><input type="radio" name="q8" value="1"> Обещание высокой доходности без риска и без лицензии НБ РБ</label>
+    <label><input type="radio" name="q8" value="0"> Доход зависит от рынка</label>
+    <label><input type="radio" name="q8" value="0"> Компания упоминает БФБ</label>
+  </div>
+</div>
+
+<!-- 9 -->
+<div class="question">
+  <h3>9. Что лучше защищает от инфляции?</h3>
+  <div class="options">
+    <label><input type="radio" name="q9" value="1"> Диверсификация: валюта + недвижимость + фонды</label>
+    <label><input type="radio" name="q9" value="0"> Хранение BYN дома</label>
+    <label><input type="radio" name="q9" value="0"> Вклад на 3 месяца</label>
+  </div>
+</div>
+
+<!-- 10 -->
+<div class="question">
+  <h3>10. Что означает повышение ставки рефинансирования НБ РБ?</h3>
+  <div class="options">
+    <label><input type="radio" name="q10" value="1"> Кредиты дорожают, депозиты становятся выгоднее</label>
+    <label><input type="radio" name="q10" value="0"> Цены автоматически снижаются</label>
+    <label><input type="radio" name="q10" value="0"> Зарплаты растут</label>
+  </div>
+</div>
+
+<!-- 11 -->
+<div class="question">
+  <h3>11. Как формировать «финансовую подушку» ?</h3>
+  <div class="options">
+    <label><input type="radio" name="q11" value="1"> Откладывать 10–20% дохода и держать часть в валюте</label>
+    <label><input type="radio" name="q11" value="0"> Брать кредит</label>
+    <label><input type="radio" name="q11" value="0"> Ждать материальной помощи</label>
+  </div>
+</div>
+
+<!-- 12 -->
+<div class="question">
+  <h3>12. Что снижает риск при онлайн-платежах ?</h3>
+  <div class="options">
+    <label><input type="radio" name="q12" value="1"> Использование 3-D Secure / SMS-кодов</label>
+    <label><input type="radio" name="q12" value="0"> Фото карты продавцу</label>
+    <label><input type="radio" name="q12" value="0"> Хранение PIN-кода в телефоне</label>
+  </div>
+</div>
+
+<!-- 13 -->
+<div class="question">
+  <h3>13. Что считается плохим финансовым решением ?</h3>
+  <div class="options">
+    <label><input type="radio" name="q13" value="1"> Кредит на телефон при наличии других долгов</label>
+    <label><input type="radio" name="q13" value="0"> Учёт расходов</label>
+    <label><input type="radio" name="q13" value="0"> Создание валютного резерва</label>
+  </div>
+</div>
+
+<!-- 14 -->
+<div class="question">
+  <h3>14. Как действует финансово грамотный человек?</h3>
+  <div class="options">
+    <label><input type="radio" name="q14" value="1"> Планирует бюджет и избегает импульсивных кредитов</label>
+    <label><input type="radio" name="q14" value="0"> Берёт кредиты на отдых</label>
+    <label><input type="radio" name="q14" value="0"> Тратит весь доход</label>
+  </div>
+</div>
+
+<!-- 15 -->
+<div class="question">
+  <h3>15. Что нужно учитывать при покупке валюты?</h3>
+  <div class="options">
+    <label><input type="radio" name="q15" value="1"> Курсовые риски и комиссии банка</label>
+    <label><input type="radio" name="q15" value="0"> Советы соцсетей</label>
+    <label><input type="radio" name="q15" value="0"> Только текущий курс</label>
+  </div>
+</div>
+
+<!-- 16 -->
+<div class="question">
+  <h3>16. Что означает «досрочное погашение кредита»?</h3>
+  <div class="options">
+    <label><input type="radio" name="q16" value="1"> Можно погасить кредит раньше срока без штрафов</label>
+    <label><input type="radio" name="q16" value="0"> Требует разрешения НБ РБ</label>
+    <label><input type="radio" name="q16" value="0"> Увеличивает проценты</label>
+  </div>
+</div>
+
+<!-- 17 -->
+<div class="question">
+  <h3>17. Какой уровень долговой нагрузки безопасен?</h3>
+  <div class="options">
+    <label><input type="radio" name="q17" value="1"> До 30–35% дохода</label>
+    <label><input type="radio" name="q17" value="0"> До 80%</label>
+    <label><input type="radio" name="q17" value="0"> Неважно</label>
+  </div>
+</div>
+
+<!-- 18 -->
+<div class="question">
+  <h3>18. Что произойдёт с BYN, если инфляция растёт быстрее ставок по депозитам?</h3>
+  <div class="options">
+    <label><input type="radio" name="q18" value="1"> Покупательная способность снижается</label>
+    <label><input type="radio" name="q18" value="0"> BYN укрепляется</label>
+    <label><input type="radio" name="q18" value="0"> Это никак не влияет</label>
+  </div>
+</div>
+
+<!-- 19 -->
+<div class="question">
+  <h3>19. Что считается диверсификацией в условиях?</h3>
+  <div class="options">
+    <label><input type="radio" name="q19" value="1"> BYN + USD/EUR + недвижимость/инвестфонды</label>
+    <label><input type="radio" name="q19" value="0"> Всё в BYN</label>
+    <label><input type="radio" name="q19" value="0"> Всё на одной карте</label>
+  </div>
+</div>
+
+<!-- 20 -->
+<div class="question">
+  <h3>20. Что означает накопление процентов по депозиту ?</h3>
+  <div class="options">
+    <label><input type="radio" name="q20" value="1"> Капитализация — проценты начисляются на проценты</label>
+    <label><input type="radio" name="q20" value="0"> Проценты списываются</label>
+    <label><input type="radio" name="q20" value="0"> Проценты выдаются только в конце срока</label>
+  </div>
+</div>
+
+<!-- 21 -->
+<div class="question">
+  <h3>21. Что такое биржевой фонд (ETF/инвестфонд) для белорусского инвестора?</h3>
+  <div class="options">
+    <label><input type="radio" name="q21" value="1"> Фонд, повторяющий индекс или стратегию</label>
+    <label><input type="radio" name="q21" value="0"> Гарантированный доход</label>
+    <label><input type="radio" name="q21" value="0"> Госвклад</label>
+  </div>
+</div>
+
+<!-- 22 -->
+<div class="question">
+  <h3>22. На что стоит обращать внимание при покупке облигаций в?</h3>
+  <div class="options">
+    <label><input type="radio" name="q22" value="1"> Валюта выпуска, срок, ставка и рейтинг эмитента</label>
+    <label><input type="radio" name="q22" value="0"> Только цену</label>
+    <label><input type="radio" name="q22" value="0"> Только название банка</label>
+  </div>
+</div>
+
+<!-- 23 -->
+<div class="question">
+  <h3>23. Как защититься от мошенников?</h3>
+  <div class="options">
+    <label><input type="radio" name="q23" value="1"> Никогда не сообщать CVV, PIN и коды из SMS</label>
+    <label><input type="radio" name="q23" value="0"> Сообщать данные сотрудникам "банка" по телефону</label>
+    <label><input type="radio" name="q23" value="0"> Отправлять фото карты продавцам</label>
+  </div>
+</div>
+
+<!-- 24 -->
+<div class="question">
+  <h3>24. Что уменьшает валютный риск?</h3>
+  <div class="options">
+    <label><input type="radio" name="q24" value="1"> Постепленная покупка валюты небольшими суммами</label>
+    <label><input type="radio" name="q24" value="0"> Разовая покупка «на всё»</label>
+    <label><input type="radio" name="q24" value="0"> Покупка только в один день</label>
+  </div>
+</div>
+
+<!-- 25 -->
+<div class="question">
+  <h3>25. Какую долю портфеля рекомендуют держать в низкорисковых активах?</h3>
+  <div class="options">
+    <label><input type="radio" name="q25" value="1"> 20–30%</label>
+    <label><input type="radio" name="q25" value="0"> 0%</label>
+    <label><input type="radio" name="q25" value="0"> 90%</label>
+  </div>
+</div>
+
+<!-- 26 -->
+<div class="question">
+  <h3>26. Что такое «дивидендная доходность»?</h3>
+  <div class="options">
+    <label><input type="radio" name="q26" value="1"> Отношение дивидендов к цене акции</label>
+    <label><input type="radio" name="q26" value="0"> Налог</label>
+    <label><input type="radio" name="q26" value="0"> Общая прибыль компании</label>
+  </div>
+</div>
+
+<!-- 27 -->
+<div class="question">
+  <h3>27. Диверсификация уменьшает…</h3>
+  <div class="options">
+    <label><input type="radio" name="q27" value="1"> Несистематический риск</label>
+    <label><input type="radio" name="q27" value="0"> Системный риск</label>
+    <label><input type="radio" name="q27" value="0"> Курсовую разницу</label>
+  </div>
+</div>
+
+<!-- 28 -->
+<div class="question">
+  <h3>28. Что такое ребалансировка портфеля?</h3>
+  <div class="options">
+    <label><input type="radio" name="q28" value="1"> Возврат активов к исходным пропорциям</label>
+    <label><input type="radio" name="q28" value="0"> Продажа всех активов</label>
+    <label><input type="radio" name="q28" value="0"> Смена банка</label>
+  </div>
+</div>
+
+<!-- 29 -->
+<div class="question">
+  <h3>29. Что делает НБ РБ при стимулировании экономики?</h3>
+  <div class="options">
+    <label><input type="radio" name="q29" value="1"> Снижает ставку рефинансирования</label>
+    <label><input type="radio" name="q29" value="0"> Увеличивает налоги</label>
+    <label><input type="radio" name="q29" value="0"> Блокирует вклады</label>
+  </div>
+</div>
+
+<!-- 30 -->
+<div class="question">
+  <h3>30. Как лучше защитить капитал при нестабильности BYN?</h3>
+  <div class="options">
+    <label><input type="radio" name="q30" value="1"> Диверсификация в разные валюты + ликвидный резерв</label>
+    <label><input type="radio" name="q30" value="0"> Панически обменять всё в один день</label>
+    <label><input type="radio" name="q30" value="0"> Игнорировать ситуацию</label>
+  </div>
+</div>
+
+<button type="submit" class="submit-btn">Отправить</button>
+</form>
+
+<div id="loading" style="display: none;">
+  <div class="loader"></div>
+  <p style="text-align:center; color:#ccc;">Обработка результатов...</p>
+</div>
+
+<div id="result" class="result-box" style="display: none;"></div>
+</section>
+
+<footer class="footer">
+  <p>© 2025 FinEdu. Все права защищены.</p>
+</footer>
+
+<script>
+document.getElementById("quizForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const totalQuestions = 30;
+  let score = 0;
+
+  for (let i = 1; i <= totalQuestions; i++) {
+    const answer = document.querySelector(`input[name="q${i}"]:checked`);
+    if (answer && answer.value === "1") score++;
+  }
+
+  const percentage = Math.round((score / totalQuestions) * 100);
+
+  let level = "", image = "", advice = "";
+  if (percentage <= 40) {
+    level = "Начинающий";
+    image = "https://img.freepik.com/premium-photo/glad-young-man-posing_1459-1298.jpg?semt=ais_hybrid&w=740";
+    advice = "Советуем начать с основ: бюджет, безопасность платежей, принципы вкладов и валюты в РБ.";
+  } else if (percentage <= 70) {
+    level = "Продвинутый";
+    image = "https://stihi.ru/pics/2019/12/22/4649.jpg";
+    advice = "Вы уже уверенно ориентируетесь в финансах РБ. Изучите облигации, валютные риски и диверсификацию.";
+  } else {
+    level = "Эксперт";
+    image = "https://avatars.mds.yandex.net/i?id=0515b645fb30398b28f6505380e9cda9692a3fdb-5487972-images-thumbs&n=13";
+    advice = "Отлично! Освойте стратегическое инвестирование, ETF и управление рисками в мультивалютном портфеле.";
+  }
+
+  const resultDiv = document.getElementById("result");
+  const loadingDiv = document.getElementById("loading");
+
+  loadingDiv.style.display = "block";
+  resultDiv.style.display = "none";
+  resultDiv.classList.remove("show");
+
+  setTimeout(() => {
+    loadingDiv.style.display = "none";
+    resultDiv.innerHTML = `
+      <h2>Ваш результат: ${percentage}%</h2>
+      <p>Уровень: <strong>${level}</strong></p>
+      <img src="${image}" alt="${level}" style="max-width:200px; margin-top:15px; border-radius:10px;">
+      <p style="margin-top:15px; color:#62e39e;">${advice}</p>
+      <p style="margin-top:10px;">Результат сохранён. Проверьте в личном кабинете.</p>
+    `;
+    resultDiv.style.display = "block";
+    setTimeout(() => resultDiv.classList.add("show"), 50);
+
+    const testResult = { score, total: totalQuestions, percentage, level, date: new Date().toLocaleString(), image };
+    localStorage.setItem("financialTestResult", JSON.stringify(testResult));
+  }, 2000);
+});
+</script>
+
+</body>
+</html>

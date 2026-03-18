@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Налогообложение</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- Хедер -->
+  <header class="main-header">
+    <div class="container nav-bar">
+      <h1 class="logo">Edu<span>Platform</span></h1>
+      <nav>
+        <ul>
+          <li><a href="financial_literacy_platform.html">На главную</a></li>
+          <li><a href="#theory">Теория</a></li>
+          <li><a href="#practice">Практика</a></li>
+          <li><a href="#quiz">Тест</a></li>
+          <li><a href="account.html">Личный кабинет</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero small-hero">
+    <div class="hero-content">
+      <h2>Налогообложение</h2>
+      <p>Узнайте, как работает система налогообложения в Республике Беларусь и как управлять своими налогами.</p>
+    </div>
+  </section>
+
+  <!-- Контент -->
+  <main class="container">
+    <!-- Прогресс -->
+    <section id="progress" class="progress-section">
+      <h2>Ваш прогресс</h2>
+      <div class="progress-bar">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+      <p id="progressText">Пройдено: 0%</p>
+    </section>
+
+    <!-- Теоретическая часть -->
+    <section id="theory">
+      <h2>Теоретическая часть</h2>
+      <p><b>Налогообложение</b> — это система взимания обязательных платежей государством с физических и юридических лиц для финансирования общественных нужд, регулируемая Налоговым кодексом РБ.</p><br>
+      <p><b>Налоговый резидент</b> — лицо, находящееся в РБ более 183 дней в году, облагаемое налогами на доходы по всему миру.</p><br>
+
+      <h3>Цели налогообложения:</h3>
+      <ul>
+        <li>Финансирование государственных расходов (образование, здравоохранение, инфраструктура).</li>
+        <li>Социальная поддержка населения через налоговые льготы.</li>
+        <li>Стимулирование экономического развития (льготы для бизнеса).</li>
+        <li>Контроль за доходами граждан и организаций.</li>
+      </ul><br>
+
+      <h3>Основные виды налогов в РБ:</h3>
+      <ol>
+        <li><b>Подоходный налог с физических лиц:</b></li>
+        <ul>
+          <li>Ставка: 13% (стандартная), 16% (для ИП в определённых случаях).</li>
+          <li>Объект: Зарплаты, премии, доходы от сдачи имущества, дивиденды.</li>
+          <li>Льготы: Вычеты на детей, обучение, страхование (до 3,186 BYN в 2025 году).</li>
+          <li>Пример: Зарплата 1,500 BYN → налог 195 BYN.</li>
+        </ul>
+        <li><b>Налог на добавленную стоимость (НДС):</b></li>
+        <ul>
+          <li>Ставка: 20% (стандартная), 10% (медикаменты, продукты), 0% (экспорт).</li>
+          <li>Объект: Товары, услуги, импорт.</li>
+          <li>Плюсы: Прозрачность для бизнеса.</li>
+          <li>Минусы: Увеличивает стоимость товаров для потребителей.</li>
+        </ul>
+        <li><b>Налог на прибыль организаций:</b></li>
+        <ul>
+          <li>Ставка: 18% (стандартная), 12% (для IT-компаний в ПВТ).</li>
+          <li>Объект: Прибыль предприятий.</li>
+          <li>Льготы: Для резидентов ПВТ, СЭЗ, сельхозпроизводителей.</li>
+          <li>Пример: Прибыль компании 100,000 BYN → налог 18,000 BYN.</li>
+        </ul>
+        <li><b>Единый налог для ИП и физлиц:</b></li>
+        <ul>
+          <li>Ставка: Фиксированная (зависит от вида деятельности, например, 200–600 BYN/месяц).</li>
+          <li>Объект: Доходы от ремесленничества, агроусадеб, услуг.</li>
+          <li>Плюсы: Простота расчёта, не требует учёта расходов.</li>
+          <li>Минусы: Не зависит от реального дохода.</li>
+        </ul>
+        <li><b>Налог на недвижимость:</b></li>
+        <ul>
+          <li>Ставка: 0.1% от стоимости для физлиц, 1% для организаций.</li>
+          <li>Объект: Жилые и коммерческие объекты.</li>
+          <li>Льготы: Для пенсионеров, многодетных семей.</li>
+          <li>Пример: Квартира стоимостью 100,000 BYN → налог 100 BYN/год.</li>
+        </ul>
+      </ol><br>
+
+      <h3>Принципы выбора налогового режима для ИП:</h3>
+      <ul>
+        <li><b>Оценка доходов:</b> Упрощённая система (5% от выручки) выгодна при низких расходах.</li>
+        <li><b>Сравнение режимов:</b> Упрощённая система, единый налог или общая система с НДС.</li>
+        <li><b>Учёт расходов:</b> Общая система выгодна при высоких расходах (например, в торговле).</li>
+        <li><b>Соответствие законодательству:</b> Проверяйте требования на сайте МНС РБ (nalog.gov.by).</li>
+        <li><b>Консультации:</b> Обратитесь к налоговому консультанту для оптимизации.</li>
+      </ul><br>
+
+      <h3>Ключевые показатели налогообложения:</h3>
+      <ul>
+        <li><b>Налоговая база:</b> Сумма, с которой взимается налог.</li>
+        <li><b>Налоговая ставка:</b> Процент или фиксированная сумма налога.</li>
+        <li><b>Налоговый период:</b> Время, за которое рассчитывается налог (месяц, квартал, год).</li>
+        <li><b>Льготы:</b> Освобождение или снижение налогов для определённых категорий.</li>
+      </ul><br>
+
+      <h3>Типичные ошибки:</h3>
+      <ul>
+        <li>Неправильный выбор налогового режима (например, единый налог при высоком доходе).</li>
+        <li>Пропуск сроков подачи деклараций (штрафы от 2 до 20 BYN за день просрочки).</li>
+        <li>Неполное использование налоговых вычетов.</li>
+        <li>Недооценка налоговой базы, ведущая к штрафам (до 40% от суммы).</li>
+        <li>Игнорирование изменений в законодательстве (например, новые ставки НДС).</li>
+      </ul><br>
+
+      <h3>Практические советы:</h3>
+      <ul>
+        <li>Используйте портал МНС РБ для подачи деклараций и расчёта налогов.</li>
+        <li>Проверяйте актуальные ставки и льготы на nalog.gov.by.</li>
+        <li>Ведите учёт доходов и расходов в электронных системах (например, 1С).</li>
+        <li>Пользуйтесь налоговыми вычетами для снижения подоходного налога.</li>
+        <li>Обновляйте знания о налогах через вебинары или курсы МНС.</li>
+      </ul><br>
+    </section>
+
+    <!-- Практические задания -->
+    <section id="practice">
+      <h2>Практические задания</h2>
+      <div class="task">
+        <i class="fas fa-book"></i>
+        <label><input type="checkbox" class="task-checkbox"> Составить список доходов, подлежащих налогообложению (зарплата, сдача жилья).</label>
+      </div>
+      <div class="task">
+        <i class="fas fa-calculator"></i>
+        <label><input type="checkbox" class="task-checkbox"> Рассчитать подоходный налог для зарплаты 2,000 BYN/месяц с учётом вычетов.</label>
+      </div>
+      <div class="task">
+        <i class="fas fa-search"></i>
+        <label><input type="checkbox" class="task-checkbox"> Изучить налоговые льготы для физлиц на сайте МНС РБ.</label>
+      </div>
+      <div class="task">
+        <i class="fas fa-file-alt"></i>
+        <label><input type="checkbox" class="task-checkbox"> Проверить, какие налоги применяются к вашей деятельности (ИП, самозанятый).</label>
+      </div>
+      <div class="task">
+        <i class="fas fa-piggy-bank"></i>
+        <label><input type="checkbox" class="task-checkbox"> Рассчитать налог на недвижимость для вашей квартиры или дома.</label>
+      </div>
+      <div class="task">
+        <i class="fas fa-shield-alt"></i>
+        <label><input type="checkbox" class="task-checkbox"> Ознакомиться с условиями упрощённой системы налогообложения для ИП.</label>
+      </div>
+      <div class="task">
+        <i class="fas fa-home"></i>
+        <label><input type="checkbox" class="task-checkbox"> Проверить сроки подачи налоговой декларации для вашего вида деятельности.</label>
+      </div>
+    </section>
+
+    <!-- Тест -->
+    <section id="quiz" class="quiz-section">
+      <h2>Тест по теме</h2>
+      <div class="quiz">
+        <div class="quiz-question">
+          <p><b>Вопрос 1:</b> Какова стандартная ставка подоходного налога в РБ?</p>
+          <label><input type="radio" name="q1" value="13"> 13%</label><br>
+          <label><input type="radio" name="q1" value="18"> 18%</label><br>
+          <label><input type="radio" name="q1" value="20"> 20%</label>
+        </div>
+
+        <div class="quiz-question">
+          <p><b>Вопрос 2:</b> Что такое налоговая база?</p>
+          <input type="text" id="q2" placeholder="Ваш ответ...">
+        </div>
+
+        <div class="quiz-question">
+          <p><b>Вопрос 3:</b> Какой налог взимается с товаров и услуг?</p>
+          <label><input type="radio" name="q3" value="НДС"> НДС</label><br>
+          <label><input type="radio" name="q3" value="Подоходный"> Подоходный налог</label><br>
+          <label><input type="radio" name="q3" value="Налог на прибыль"> Налог на прибыль</label>
+        </div>
+
+        <div class="quiz-question">
+          <p><b>Вопрос 4:</b> Кто считается налоговым резидентом РБ?</p>
+          <select id="q4">
+            <option value="">--Выберите--</option>
+            <option value="183"> Лицо, находящееся в РБ более 183 дней в году</option>
+            <option value="90"> Лицо, находящееся в РБ более 90 дней в году</option>
+            <option value="365"> Лицо, находящееся в РБ 365 дней в году</option>
+          </select>
+        </div>
+
+        <div class="quiz-question">
+          <p><b>Вопрос 5:</b> Что снижает налоговую нагрузку для физлиц?</p>
+          <label><input type="radio" name="q5" value="вычеты"> Налоговые вычеты</label><br>
+          <label><input type="radio" name="q5" value="увеличение дохода"> Увеличение дохода</label><br>
+          <label><input type="radio" name="q5" value="единый налог"> Переход на единый налог</label>
+        </div>
+
+        <button onclick="checkQuiz()">Проверить</button>
+        <p id="quizResult"></p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // --- Сохранение данных о прохождении курса ---
+    function saveCourseProgress(progress) {
+      const courses = JSON.parse(localStorage.getItem("completedCourses")) || [];
+      const courseTitle = "Налогообложение";
+
+      const existingCourse = courses.find(c => c.title === courseTitle);
+
+      if (existingCourse) {
+        existingCourse.progress = progress;
+      } else {
+        courses.push({ title: courseTitle, progress });
+      }
+
+      localStorage.setItem("completedCourses", JSON.stringify(courses));
+      localStorage.setItem("courseProgress_taxation", progress);
+    }
+
+    // --- Обновление прогресса по заданиям ---
+    const checkboxes = document.querySelectorAll('.task-checkbox');
+    const progressFill = document.getElementById('progressFill');
+    const progressText = document.getElementById('progressText');
+
+    checkboxes.forEach(cb => cb.addEventListener('change', updateProgress));
+
+    function updateProgress() {
+      const completed = document.querySelectorAll('.task-checkbox:checked').length;
+      const total = checkboxes.length;
+      const percent = Math.round((completed / total) * 100);
+      progressFill.style.width = percent + '%';
+      progressText.textContent = 'Пройдено: ' + percent + '%';
+      // сохраняем состояние чекбоксов
+      const checkedStates = Array.from(checkboxes).map(cb => cb.checked);
+      localStorage.setItem("taxationTasks", JSON.stringify(checkedStates));
+      // сохраняем общий прогресс
+      saveCourseProgress(percent);
+    }
+
+    // --- Восстановление состояния при загрузке ---
+    window.addEventListener('DOMContentLoaded', () => {
+      // восстанавливаем состояние чекбоксов
+      const savedTasks = JSON.parse(localStorage.getItem("taxationTasks"));
+      if (savedTasks) {
+        checkboxes.forEach((cb, i) => cb.checked = savedTasks[i]);
+      }
+
+      // восстанавливаем прогресс
+      const savedProgress = localStorage.getItem("courseProgress_taxation");
+      if (savedProgress) {
+        progressFill.style.width = savedProgress + '%';
+        progressText.textContent = 'Пройдено: ' + savedProgress + '%';
+      }
+    });
+
+    function checkQuiz() {
+      let score = 0;
+      const q1 = document.querySelector('input[name="q1"]:checked');
+      const q2 = document.getElementById('q2').value.toLowerCase();
+      const q3 = document.querySelector('input[name="q3"]:checked');
+      const q4 = document.getElementById('q4').value;
+      const q5 = document.querySelector('input[name="q5"]:checked');
+
+      if (q1 && q1.value === '13') score++;
+      if (q2.includes('база') || q2.includes('сумма') || q2.includes('налог')) score++;
+      if (q3 && q3.value === 'НДС') score++;
+      if (q4 === '183') score++;
+      if (q5 && q5.value === 'вычеты') score++;
+
+      const result = document.getElementById('quizResult');
+      result.style.fontWeight = 'bold';
+      if (score === 5) {
+        result.style.color = 'green';
+        result.textContent = 'Отлично! Все ответы верны.';
+      } else if (score >= 3) {
+        result.style.color = 'orange';
+        result.textContent = 'Хорошо, но есть ошибки.';
+      } else {
+        result.style.color = 'red';
+        result.textContent = 'Попробуйте ещё раз!';
+      }
+    }
+  </script>
+</body>
+</html>

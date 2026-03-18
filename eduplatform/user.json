@@ -1,0 +1,7 @@
+{
+    "test@mail.ru": {
+        "password": "$2y$10$T7r4aCkqRz4...",
+        "firstName": "Тест",
+        "lastName": "Пользователь"
+    }
+}
